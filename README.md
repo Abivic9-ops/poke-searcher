@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Poke Search Project Documentation
 
-## Getting Started
+## Overview
+This application provides a sophisticated digital interface for exploring the vast world of Pokemon. Built with performance and elegance in mind, the platform allows users to access comprehensive biological and combat statistics for any species in the official database. The design focuses on a clean aesthetic that enhances the user experience through smooth transitions and high contrast visual elements.
 
-First, run the development server:
+## Core Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Visual Excellence
+The interface utilizes a modern glassmorphism design language. This approach creates a sense of depth and hierarchy by using semi transparent surfaces and soft background blurs. The application maintains a premium feel while ensuring that data remains the primary focus.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Dual Theme Support
+Users can choose between Light and Dark visual modes. The Dark mode offers a focused environment with deep tones and subtle glow effects. The Light mode provides a crisp and bright experience with high legibility. Switching between these modes is seamless and instantaneous.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Intelligent Data Retrieval
+The search system connects directly to the PokeAPI for accurate and updated information. Upon initiating a new search, the current display clears to prepare for incoming data. This ensures that the user is always presented with fresh and relevant content.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Responsive Architecture
+The layout adapts gracefully to various device sizes. Whether accessed on a mobile phone or a large desktop monitor, the proportions and spacing adjust to provide an optimal viewing experience. The grid system ensures that all statistics and images remain perfectly aligned.
 
-## Learn More
+## Technical Implementation
 
-To learn more about Next.js, take a look at the following resources:
+### Built With
+* React Framework
+* Next.js App Router
+* Tailwind CSS for Styling
+* Lucide React Icons
+* Official PokeAPI
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Performance Optimization
+The application uses optimized image rendering and state management to ensure smooth interactions. Animations are hardware accelerated to maintain a high frame rate during transitions.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Installation Guide
 
-## Deploy on Vercel
+To set up the project locally, follow these steps:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Clone the repository to your machine
+2. Open the terminal in the project directory
+3. Run the installation command to fetch dependencies
+4. Start the development server using the appropriate command
+5. Access the application in your browser at the specified local port
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Usage Instructions
+1. Select your preferred theme using the toggle in the top right corner
+2. Type a Pokemon name or identification number into the search field
+3. Press the search button or hit enter to initiate the fetch process
+4. Observe the loading state while the system retrieves data
+5. View the detailed profile including types, physical traits, and base stats
+
+## Design Philosophy
+The goal of this project is to merge functionality with beauty. Every element is placed with purpose, ensuring that the interface remains uncluttered and professional. The use of vibrant accent colors against muted backgrounds creates a dynamic visual rhythm that guides the user through the data.
